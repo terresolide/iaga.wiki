@@ -7,6 +7,6 @@
 ## Methods
 | method | return | description |
 | ------ | ------ | ----------- |
-| ```addTemporalExtend(<string> $datemin, <string> $datemax)``` |    | bounds the return data between the 2 dates|
+| ```addTemporalExtend(<string> $datemin, <string> $datemax)``` |    | limits the data returned to the values between $datemin and $datemax ($datemin and $datemin can be `NULL`)|
 
  
