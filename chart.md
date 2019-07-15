@@ -11,7 +11,7 @@
 
 | method | return | description |
 | ------ | ------ | ----------- |
-| `setColor(<string|array>)` | | change the chart color(s)|
+| `setColor(<string\|array>)` | | change the chart color(s)|
 | `setHeight(<int>)` | | set chart height |
 | `setOptions(<array>)` | | set Chart options @see [Chart options in Highchart](https://api.highcharts.com/highcharts/chart)|
 | `setTitle(<string> $title)` | | Add a title to the chart **page** |
