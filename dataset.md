@@ -15,7 +15,7 @@
 | `addTemporalExtend(<string> $datemin, <string> $datemax)` |    | limits the data returned to the values between `$datemin` and `$datemax` (`$datemin` and `$datemin` can be `NULL`, else in format iso8601 `YYYY-MM-DD` ...)|
 | `removeTemporalExtend()` | | remove the time bounds |
 | `toJson()` |` <string>` | return string json of data and metadata ready to display |
-| `toXml()` | `<string>` | @todo |
+| `toXml()` | `<DOMDocument>` | @todo |
 
 
 
