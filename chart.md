@@ -1,6 +1,14 @@
 # Class \Iaga\Chart
 
+
+## Usage example
+
+## Creation
+
 ## Methods
+
+
+
 | method | return | description |
 | ------ | ------ | ----------- |
 | `setColor(<string|array>)` | | change the chart color(s)|
@@ -10,4 +18,6 @@
 | `setWidth(<int>)` || set chart width |
 | `toHTML(<string> $title)` | `<string> HTML page` | return a HTML page with metadata and chart|
 
-* methods inherited from [Dataset](https://github.com/terresolide/iaga/wiki/dataset#Methods)
+
+* **methods inherited from** [Dataset](https://github.com/terresolide/iaga/wiki/dataset#Methods)
+
