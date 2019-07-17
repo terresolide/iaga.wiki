@@ -50,7 +50,7 @@ and then you can create `\Iaga\Dataset` from url:
 | `getData()` | `<Array> data` | return the data extracted form the file |
 | `addTemporalExtent(<string> $datemin, <string> $datemax)` |    | limits (or extends for char) the data returned to the values between `$datemin` and `$datemax` (`$datemin` and `$datemin` can be `NULL`, else in format iso8601 `YYYY-MM-DD` ...)|
 | `removeTemporalExtent()` | | remove the time bounds |
-| `toDOMDocument()` | | @todo |
+| `toDOMDocument()` | <DOMDocument>| @todo |
 | `toJson()` |` <string>` | return string json of data and metadata ready to display |
 | `toXml()` | `<string>` | @todo |
 
