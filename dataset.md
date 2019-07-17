@@ -17,8 +17,7 @@
 ### getCode
 ```php
    $dataset = new \Iaga\Dataset('data/iaga_file.dat');
-   $code = $dataset->getCode();
-   echo $code;
+   echo $dataset->getCode();
 ```
 ## Creation
 ### from file path
