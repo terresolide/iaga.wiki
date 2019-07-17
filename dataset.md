@@ -1,8 +1,44 @@
 # Class \Iaga\Dataset
 
 ## Usage example
+### Export json
+```php
+   $dataset = new \Iaga\Dataset('data/iaga_file.dat');
+   header('Content-Type: application/json');
+   echo $dataset->toJson();
+```
+### Export xml
+```php
+   $dataset = new \Iaga\Dataset('data/iaga_file.dat');
+   header('Content-Type: application/xml');
+   echo $dataset->toXml();
+```
 
+### getCode
+```php
+   $dataset = new \Iaga\Dataset('data/iaga_file.dat');
+   $code = $dataset->getCode();
+   echo $code;
+```
 ## Creation
+### from file path
+```php
+    $dataset = new \Iaga\Dataset('data/Dst_2019-07-06_2019-07-13_Q.dat');
+```
+### from url 
+You need to active the directvie `allow_url_fopen` in PHP configuration.
+For example, you need in `php.ini` file:
+```txt
+ allow_url_fopen = on
+```
+and then you can create `\Iaga\Dataset` from url:
+```php
+    //from http url
+    $dataset = new \Iaga\Dataset('https://xxx.com/Dst_2019-07-06_2019-07-13_Q.dat');
+
+    // from ftp url
+    $dataset = new \Iaga\Dataset('ftp:://username:password@xxx.com/Dst_2019-07-06_2019-07-13_Q.dat');
+```
 
 ## Methods
 | method | return | description |
