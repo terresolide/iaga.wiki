@@ -43,7 +43,8 @@ and then you can create `\Iaga\Dataset` from url:
 ## Methods
 | method | return | description |
 | ------ | ------ | ----------- |
-| `concat(<Iaga\Dataset> $dataset, <Boolean> $force)` | | @todo concat the data from another dataset with `$this` |
+| `combine(<Iaga\Dataset> $dataset)` | | @todo combine the data from another dataset (of different code) with this data |
+| `concat(<Iaga\Dataset> $dataset, <Boolean> $force)` | | @todo concat the data from another dataset (of same code) with `$this` |
 | `getCode()` | `<string> Iaga Code` | return the iaga code of the data |
 | `getMetadata()` | `<Array> metadata` | return an associative array of metadata extracted from the file |
 | `setMetadata(<string> $key, <mixed> $value)` | | Add a metadata named `$key` and with value `$value` |
